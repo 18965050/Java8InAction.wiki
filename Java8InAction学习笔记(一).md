@@ -41,7 +41,7 @@ a-> "green".equals(a.getColor()) //只有一个参数的情况
 ```
 
 ### capturing lambda
-lambda表达式可使用外部变量. 对应实例和静态变量, 没有限制. 但对于局部变量必须是final的. 
+lambda表达式可使用外部变量. 对应实例和静态变量, 没有限制. 但对于局部变量必须是final或有效final(effective final)的. 
 
 ### 方法引用
 方法引用在已有的方法上实现函数式接口的方式调用(即lambda表达式的替换).

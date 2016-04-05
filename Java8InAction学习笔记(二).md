@@ -18,8 +18,10 @@ s.forEach(System.out:println); #失败, 报IllegalStateException
 
 Stream中的操作可被分为:
 - 中间操作(intermediate operations): filter, map, limit等. 中间操作是懒加载的, 会等到终结操作执行时才开始执行. 这是由于中间操作会存在合并,过滤等情况
-  	比如下面的代码:
-  	![中间操作懒加载](attachment/img/2/stream-intermediate-lazy-load.png)
+  比如下面的代码:
+
+  ![中间操作懒加载](attachment/img/2/stream-intermediate-lazy-load.png)
+
   	输出为:
   	```
 	filtering pork
